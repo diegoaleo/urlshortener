@@ -13,6 +13,7 @@ async def a() :
         short_code="asdasdasd",
         original_url= "fffff",
         created_at= valid_date)
+        #mine
     #mapping = await store.create_mapping(mapping_obj)
     found   = await store.find_by_short_code("asdasdasd")
     print(found.original_url)
